@@ -1,0 +1,4 @@
+interface:
+  display_name: "Reminders Hierarchy"
+  short_description: "Inspect and verify Apple Reminders subtasks on Mac"
+  default_prompt: "Use $reminders-hierarchy to inspect the parent and subtasks of a reminder."
